@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Table Example](#Heading-1)
+2. [Keyboard](#Heading-2)
+3. [Email Link](#Heading-3)
+
 # Heading 1
 
 |col1|col2|col3|
