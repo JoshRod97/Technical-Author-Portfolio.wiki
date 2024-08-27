@@ -11,5 +11,7 @@
 
 ### Heading 3
 
+[Send me an email](mailto:joshua.rodriguez7@icloud.com)
+
 Welcome to the Joshua-Portfolio wiki!
 
