@@ -7,6 +7,8 @@
 
 ## Heading 2
 
+![](front_bg-white_T0f1g3a_caps-dark.jpg)
+
 ### Heading 3
 
 Welcome to the Joshua-Portfolio wiki!
