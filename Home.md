@@ -7,7 +7,7 @@
 
 ## Heading 2
 
-![](front_bg-white_T0f1g3a_caps-dark.jpg)
+![Keyboard](https://github.com/JoshRod97/Joshua-Portfolio/blob/main/front_bg-white_T0f1g3a_caps-dark.jpg)
 
 ### Heading 3
 
