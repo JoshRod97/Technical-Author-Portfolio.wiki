@@ -10,7 +10,7 @@ To get started, you will need:
   * To setup a Home Hub, see [Set up your HomePod, HomePod mini, Apple TV, or iPad as a home hub](https://support.apple.com/kb/HT207057)
 * Smart home accessories compatible with [Apple's Homekit](https://support.apple.com/en-us/104998). 
 
-If you have yet to set up an accessories in the Home app, see [Add a Smart Home Accessory to the Home app.](https://support.apple.com/en-us/104998).
+If you have yet to set up an accessories in the Home app, see [Add a Smart Home Accessory to the Home app](https://support.apple.com/en-us/104998).
 
 # Add a Scene
 
