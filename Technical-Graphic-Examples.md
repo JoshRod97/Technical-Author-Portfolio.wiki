@@ -10,4 +10,4 @@ Below are some examples of visuals and graphics made to supplement technical doc
 ![Auth-code](https://github.com/JoshRod97/Technical-Author-Portfolio/blob/main/auth-code-inj-55.png)
 
 # iCloud Workflow
-![icloud](
+![icloud](https://github.com/JoshRod97/Technical-Author-Portfolio/blob/main/icloud-infographic.png)
