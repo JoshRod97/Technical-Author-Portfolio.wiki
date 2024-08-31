@@ -1,19 +1,15 @@
+# Welcome
+
+Welcome to my technical writing portfolio. I appreciate you taking your time to look through some of my work examples. These projects were either produced as part of my professional work as a technical writer or in my free time to demonstrate technical writing principles. 
+
+Below is a table of contents of the projects available on this GitHub wiki.
+
+Please enjoy, and thank you!
+
 # Table of Contents
-1. [Table Example](#Heading-1)
-2. [Keyboard](#Heading-2)
-3. [Email Link](#Heading-3)
+1. [Setup a Scene with the Home App](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Set-up-Scenes-with-the-Home-App-on-iOS-%E2%80%90-User-Guide-Example)
+2. [Setup a Minecraft Multiplayer Server with Java](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Create-a-Minecraft-Server-using-Java-on-MacOS)
+3. [Technical Graphics](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Technical-Graphic-Examples)
 
-# Heading 1
 
-|col1|col2|col3|
----|---|---
-|col1 text|col2 text|col3 text|
-|bah|bahbah|bahbahbah|
-
-## Heading 2
-![Keyboard](https://github.com/JoshRod97/Joshua-Portfolio/blob/main/front_bg-white_T0f1g3a_caps-dark.jpg)
-[![Mode Tempo Review](https://img.youtube.com/vi/9ADFpt7JhcM/0.jpg)](https://www.youtube.com/watch?v=9ADFpt7JhcM)
-### Heading 3
-
-[Send me an email](mailto:joshua.rodriguez7@icloud.com)
 
