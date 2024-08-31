@@ -56,6 +56,7 @@ Save the changes and logout of your router.
 The server properties file contains all the settings for your server, including game difficulty, world seed and your server IP to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP to enable others outside of your local network to join your multiplayer world.
 
 You will first need to find your external IP address, this is different than the ones you found in the system settings.
+
 **Note**: If you have players connected on computers using the same network that you are running the server from, they will login to the sever using your local/internal IP address.
 * To find your external IP address, use [IP Chicken](https://www.ipchicken.com/) to find your IP Address and copy that IP displayed on the page to your clipboard. 
 * Navigate to the "Minecraft Server" folder on your desktop, and locate the **server.properties** files. 
