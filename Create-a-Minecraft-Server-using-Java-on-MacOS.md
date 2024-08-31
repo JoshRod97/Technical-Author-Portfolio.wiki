@@ -32,7 +32,7 @@ Return to your terminal window and run the same command again, `java -jar server
 Running this command will then open the Minecraft Server console window, and will begin the world generation.
 
 # Port Forwarding
-In order for other non-local players to connect to your Minecraft server, you will need to forward a port. This allows players outside your local area network (LAN) to connect to your IP addresses. To do this you will need to login to your router using the instructions below: 
+In order for other non-local players to connect to your Minecraft server, you will need to forward a port. This allows players outside your local area network (LAN) to connect to your IP address. To do this you will need to login to your router using the instructions below: 
 
 ## Locate Your Local IP Address
 Your computer has multiple IP addresses, the two you will need for this step are your local/internal and router IP address. 
