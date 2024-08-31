@@ -1,6 +1,14 @@
-The Home app enables you to utilize smart-home devices, such as lights, audio systems and other smart-appliances to simplify and automate everyday tasks. Scenes are great feature that allow your smart accessories to work together to create automation such as ensuring all your lights turn on as you arrive home, or to set the mood for a movie night by dimming the lights and turning on your Apple TV.
+The Home app enables you to utilize smart-home devices, such as lights, audio systems and other smart-appliances to simplify and automate everyday tasks. Scenes are a great way to allow your smart accessories to work together, such as ensuring all your lights turn on as you arrive home, or to set the mood for a movie night by dimming the lights and turning on your Apple TV.
 
-In this guide, you will learn how to add and setup a scene using the Home app and some of your smart home enabled devices.  
+In this guide, you will learn how to add and setup a scene using the Home app and some of your smart home enabled devices. 
+
+# Prerequisites
+To get started, you will need:
+*  An iPhone or iPad running the latest version of iOS or iPadOS.
+  * To update your device to the latest OS version, see [Update your iPhone or iPad](https://support.apple.com/kb/HT204204)
+* A Home Hub.
+  * To setup a Home Hub, see [Set up your HomePod, HomePod mini, Apple TV, or iPad as a home hub](https://support.apple.com/kb/HT207057)
+* Smart home accessories compatible with [Apple's Homekit](https://support.apple.com/en-us/104998). 
 
 If you have yet to set up an accessories in the Home app, see [Add a Smart Home Accessory to the Home app.](https://support.apple.com/en-us/104998).
 
