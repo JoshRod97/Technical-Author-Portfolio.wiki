@@ -35,12 +35,12 @@ Running this command will then open the Minecraft Server console window, and wil
 In order for other non-local players to connect to your Minecraft server, you will need to forward a port for them to connect to. To do this you will need to login to your router using the instructions below: 
 
 ## Locate Your Local IP Address
-Your computer has two IP address, a local and public IP address. 
+Your computer has multiple IP addresses, the two you will need for this step are your local/internal and router IP address. 
 * Navigate to the **System Settings** app on your Mac.
 * Select **Network** in the left rail.
 * On the network you are connected to you, select **Details** to the right of the network name.
 * In the left rail, select TCP/IP.
-* Take note of the addresses labeled, **IP Address** (local/internal IP) and **Router**
+* Take note of the addresses labeled, **IP Address** (your local/internal IP) and **Router**
 
 ## Login to Your Router
 * Open up your web browser and type your router IP address you found in the previous steps into the URL bar.
