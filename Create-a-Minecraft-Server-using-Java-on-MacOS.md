@@ -35,8 +35,10 @@ Running this command will then open the Minecraft Server console window, and wil
 
 In order to 
 
-# Server Administration
+# Server Properties 
+The server properties file contains all the settings for your server, including game difficulty, world seed and fields to configure your server IP and Ports to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP and port to enable others outside of your local network to join your multiplayer world.
 
-Using the files 
+In the "Minecraft Server" folder, locate the **server.properties** files. 
+* Right click the file and select **Edit**.
 
 
