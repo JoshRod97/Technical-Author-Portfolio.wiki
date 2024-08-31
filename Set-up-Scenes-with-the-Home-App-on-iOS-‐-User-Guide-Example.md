@@ -32,6 +32,7 @@ Your new scene is now visible on the homepage of the Home app under the **Scenes
 
 ![Add Scene Video](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnN3dW54ZmRiYjgycnVtYXFyeWh6dGUxOTlpejlvaGdmMjVmOXB6OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1qkjMr2PBQqIlbsqo0/giphy.gif)
 
+
 # Activate a Scene with Automation
 As shown in the previous section, you may use the Home app to toggle scenes, however, you can also activate scenes in many other ways, including with Siri or with automation.
 
