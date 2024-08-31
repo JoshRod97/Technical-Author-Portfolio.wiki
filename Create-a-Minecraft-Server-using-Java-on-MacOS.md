@@ -60,7 +60,16 @@ You will first need to find your external IP address, this is different than the
 * To find your external IP address, use [IP Chicken](https://www.ipchicken.com/) to find your IP Address and copy that IP displayed on the page to your clipboard. 
 * Navigate to the "Minecraft Server" folder on your desktop, and locate the **server.properties** files. 
 * Right click the file and select **Edit**.
-* Locate the line named `server-ip=` and enter in your IP address, e.g. `server-ip=[your ip address]`
+* Locate `server-ip=` and enter in your IP address, e.g. `server-ip=[your IP address]`
+* Save and close the file.
+
+The server is now ready to run, using the **start.bat** file in the "Minecraft Server" folder, and players can start connecting to play online.
+
+# Helpful Server Commands
+Below is a list of helpful commands to know as the server admin:
+
+
+
 
 
 
