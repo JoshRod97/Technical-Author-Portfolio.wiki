@@ -43,14 +43,14 @@ Your computer has multiple IP addresses, the two you will need for this step are
 * Take note of the addresses labeled, **IP Address** (your local/internal IP) and **Router**
 
 ## Login to Your Router
-* Open up your web browser and type your router IP address you found in the previous steps into the URL bar.
-* Log in to your router using your credentials. If this is your first time logging in to your router, the username by default is usually `admin` and the password is either `password` or `admin`.
+* Open your web browser and type the router IP address you found in the previous steps into the URL bar.
+* use the prompt to Login to your router using your router credentials (This is different than your Network name and password). If this is your first time logging in to your router, the username by default is usually `admin` and the password is either `password` or `admin`.
 
 Each router interface is different and I recommend searching for instructions for your specific model/brand of router, but in general you will be searching for advanced settings, and a section labeled port forwarding.
 
-Once you have found the settings for port forwarding, set the external and internal ports to `TCP/UDP: 25565` (The port used for Minecraft: Java Version) and the Internal IP address to the IP address you found in your MacOS System Settings. 
+Once you have found the settings for port forwarding, set the external and internal ports to `TCP/UDP: 25565` (The port used for Minecraft: Java Edition), and set the Internal IP address to the local/internal IP you found in your MacOS System Settings. 
 
-Save your changes and close the logout of your router.
+Save the changes and logout of your router.
 
 # Server Properties 
 The server properties file contains all the settings for your server, including game difficulty, world seed and your server IP to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP to enable others outside of your local network to join your multiplayer world.
