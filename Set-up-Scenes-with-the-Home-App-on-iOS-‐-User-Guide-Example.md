@@ -11,6 +11,7 @@ Navigate to the Home app on your mobile device.
 
 From the Home app, tap on the **+** icon, located in the top right corner.
 * Select **Add Scene**, denoted by the crescent moon icon.
+
 In the New Scene setup screen, select **Custom**, located below the suggested scenes, to configure a customized scene. 
 * Type in a name for your scene in the field.
   * You may also tap the Home icon to the left of the Scene Name to add a customized icon and color for your Scene. 
