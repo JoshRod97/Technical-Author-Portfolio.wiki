@@ -8,7 +8,7 @@ Please enjoy, and thank you!
 
 # Table of Contents
 1. [Setup a Scene with the Home App](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Set-up-Scenes-with-the-Home-App-on-iOS-%E2%80%90-User-Guide-Example)
-2. [Setup a Minecraft Multiplayer Server with Java](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Create-a-Minecraft-Server-using-Java-on-MacOS)
+2. [Setup a Minecraft Server with Java](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Create-a-Minecraft-Server-using-Java-on-MacOS)
 3. [Technical Graphics](https://github.com/JoshRod97/Technical-Author-Portfolio/wiki/Technical-Graphic-Examples)
 
 
