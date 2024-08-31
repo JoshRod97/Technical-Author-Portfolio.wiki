@@ -50,12 +50,17 @@ Each router interface is different and I recommend searching for instructions fo
 
 Once you have found the settings for port forwarding, set the external and internal ports to `TCP/UDP: 25565` (The port used for Minecraft: Java Version) and the Internal IP address to the IP address you found in your MacOS System Settings. 
 
-Save your changes and close the logout of your router. 
+Save your changes and close the logout of your router.
 
 # Server Properties 
-The server properties file contains all the settings for your server, including game difficulty, world seed and fields to configure your server IP and Ports to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP and port to enable others outside of your local network to join your multiplayer world.
+The server properties file contains all the settings for your server, including game difficulty, world seed and your server IP to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP to enable others outside of your local network to join your multiplayer world.
 
-In the "Minecraft Server" folder, locate the **server.properties** files. 
+You will first need to find your external IP address, this is different than the ones you found in the system settings.
+**Note**: If you have players connected on computers using the same network that you are running the server from, they will login to the sever using your local/internal IP address.
+* To find your external IP address, use [IP Chicken](https://www.ipchicken.com/) to find your IP Address and copy that IP displayed on the page to your clipboard. 
+* Navigate to the "Minecraft Server" folder on your desktop, and locate the **server.properties** files. 
 * Right click the file and select **Edit**.
+* Locate the line named `server-ip=` and enter in your IP address, e.g. `server-ip=[your ip address]`
+
 
 
