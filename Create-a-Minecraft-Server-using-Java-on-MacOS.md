@@ -58,7 +58,7 @@ The server properties file contains all the settings for your server, including 
 You will first need to find your external IP address, this is different than the ones you found in the system settings.
 
 **Note**: If you have players connected on computers using the same network that you are running the server from, they will login to the sever using your local/internal IP address.
-* To find your external IP address, use [IP Chicken](https://www.ipchicken.com/) to find your IP Address and copy that IP displayed on the page to your clipboard. 
+* To find your external IP address, use [IP Chicken](https://www.ipchicken.com/) and copy that IP displayed on the page to your clipboard. 
 * Navigate to the "Minecraft Server" folder on your desktop, and locate the **server.properties** files. 
 * Right click the file and select **Edit**.
 * Locate `server-ip=` and enter in your IP address, e.g. `server-ip=[your IP address]`
