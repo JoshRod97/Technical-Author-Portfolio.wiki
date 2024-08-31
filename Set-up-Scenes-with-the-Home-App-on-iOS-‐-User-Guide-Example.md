@@ -15,7 +15,7 @@ If you have yet to set up an accessories in the Home app, see [Add a Smart Home 
 Navigate to the Home app on your mobile device. From the Home app, tap on the **+** icon, located in the top right corner.
 * Select **Add Scene**, denoted by the crescent moon icon.
 
-From this menu, you can configure the settings for your scene. 
+From this menu, you can configure the settings for your scene. Here, there are also suggestions for common scenes that are preconfigured. Below are the steps to set up your own scene:
 * Select **Custom**, located below the suggested scenes, to configure a customized scene. 
 * Type in a name for your scene in the field.
   * You may also tap the Home icon to the left of the Scene Name to add a customized icon and color for your Scene. 
