@@ -10,6 +10,6 @@ To get started you will need:
 
 # Download and Install Minecraft Server
 
-Download the latest version of **Minecraft_server.1.21.1jar** located on the Minecraft.net site [here](https://www.minecraft.net/en-us/download/server). Once the download is complete move locate the file in your **Downloads** folder and drag and drop it to your **Desktop**.
+Download the latest version of **Minecraft_server.1.21.1jar** located [here](https://www.minecraft.net/en-us/download/server). Once the download is complete move locate the file in your **Downloads** folder and drag and drop it to your **Desktop**.
 * Create a new Folder on your Desktop and name it "Minecraft Server."
 
