@@ -19,13 +19,14 @@ In the New Scene setup screen, select **Custom**, located below the suggested sc
 * From the list of available accessories, select which accessories you would like to include in your scene by tapping the name of each accessory. 
 * Configure the accessories for the desired behavior when the Scene is activated. 
 * Tap **Done** in the top right corner.
-* On the Home app, your new scene is now visible under the **Scenes** section of the app, and can be toggled by tapping the name of the scene. 
+
+Your new scene is now visible on the homepage of the Home app under the **Scenes** section, and can be toggled by tapping the name of the scene. 
 
 # Activate a Scene with Automation
-As shown in the previous section you may use the Home app to toggle scenes, however, you can also activate scenes in many other ways, including Siri or with automation.
+As shown in the previous section, you may use the Home app to toggle scenes, however, you can also activate scenes in many other ways, including with Siri or with automation.
 
 ## Activate a Scene with Siri
-Once you have added a scene to the Home app, Siri will automatically recognize the name of the scene and can activate it when using the "Hey Siri" vocal command on your mobile device or HomePod. 
+Once you have added a scene to the Home app, Siri will automatically recognize the name of the scene and can activate it when using the "Hey Siri" voice command on your mobile device or HomePod. 
 * By using the syntax, "Hey Siri, set my [Scene Name] scene," Siri will activate the scene automatically. 
 
 ## Set up Home app Automation
