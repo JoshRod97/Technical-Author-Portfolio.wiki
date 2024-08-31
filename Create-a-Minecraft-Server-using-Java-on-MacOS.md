@@ -32,8 +32,25 @@ Return to your terminal window and run the same command again, `java -jar server
 Running this command will then open the Minecraft Server console window, and will begin the world generation.
 
 # Port Forwarding
+In order for other non-local players to connect to your Minecraft server, you will need to forward a port for them to connect to. To do this you will need to login to your router using the instructions below: 
 
-In order to 
+## Locate Your Local IP Address
+Your computer has two IP address, a local and public IP address. 
+* Navigate to the **System Settings** app on your Mac.
+* Select **Network** in the left rail.
+* On the network you are connected to you, select **Details** to the right of the network name.
+* In the left rail, select TCP/IP.
+* Take note of the addresses labeled, **IP Address** (local/internal IP) and **Router**
+
+## Login to Your Router
+* Open up your web browser and type your router IP address you found in the previous steps into the URL bar.
+* Log in to your router using your credentials. If this is your first time logging in to your router, the username by default is usually `admin` and the password is either `password` or `admin`.
+
+Each router interface is different and I recommend searching for instructions for your specific model/brand of router, but in general you will be searching for advanced settings, and a section labeled port forwarding.
+
+Once you have found the settings for port forwarding, set the external and internal ports to `TCP/UDP: 25565` (The port used for Minecraft: Java Version) and the Internal IP address to the IP address you found in your MacOS System Settings. 
+
+Save your changes and close the logout of your router. 
 
 # Server Properties 
 The server properties file contains all the settings for your server, including game difficulty, world seed and fields to configure your server IP and Ports to run the server from. There are a lot of options to configure here, but for now you will just need to input the correct server IP and port to enable others outside of your local network to join your multiplayer world.
