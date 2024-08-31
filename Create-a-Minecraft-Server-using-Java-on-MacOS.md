@@ -8,8 +8,31 @@ To get started you will need:
 * A Mac running MacOS Mojave or newer (Java 17 contains compatibility issues with MacOS 10.14.5 and earlier).
 * Installed Minecraft Java Edition
 
-# Download and Install Minecraft Server
+# Download the Minecraft Server Files.
 
-Download the latest version of **Minecraft_server.1.21.1jar** located [here](https://www.minecraft.net/en-us/download/server). Once the download is complete move locate the file in your **Downloads** folder and drag and drop it to your **Desktop**.
-* Create a new Folder on your Desktop and name it "Minecraft Server."
+Download the latest version Minecraft server located [here](https://www.minecraft.net/en-us/download/server). Once the download is complete, locate the **server.jar** file in your **Downloads** folder and drag and drop it to your **Desktop**.
+* Create a new Folder on your Desktop and name it "Minecraft Server." Then, drag and drop the server.jar into the new "Minecraft Server" folder.
+
+You will now need to open the *Terminal* app on your mac to finish the Minecraft server download process. 
+* On your keyboard hit **Cmd** + the space bar to open **Spotlight**. Type in "Terminal" and hit **Enter** to use spotlight search to open Terminal.
+* In terminal run the following commands to navigate to the correct directory:
+  * `cd desktop`
+  * `cd Minecraft Server`
+  * `java -jar server.jar`
+
+Running this command prompts MacOS to display a pop-up window to allow permission for the server.jar file to run and access files on your desktop. Select **OK**.
+The terminal window will now run the server.jar file and begin downloading server files to the "Minecraft Server" folder on your desktop. This process will be halted after a short time, and the terminal window will display an error message that states, `Failed to to load eula.txt` and instruct you to accept the End-User License Agreement (EULA) that has been downloaded to the "Minecraft Server" folder. 
+* Navigate to the "Minecraft Server" folder and locate the eula.txt file.
+* Double click the file to open it with Text Edit.
+* Once you have read the EULA, change the last statement from `eula=false` to `eula=true`
+* Save the file using **Cmd** + **S** on your keyboard, and close the text file. 
+
+Return to your terminal window and run the same command again, `java -jar server.jar` to continue downloading the server files. 
+
+Running this command will then open the Minecraft Server console window, and will begin the world generation.
+
+# Server Administration
+
+Using the files 
+
 
