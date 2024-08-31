@@ -22,6 +22,8 @@ In the New Scene setup screen, select **Custom**, located below the suggested sc
 
 Your new scene is now visible on the homepage of the Home app under the **Scenes** section, and can be toggled by tapping the name of the scene. 
 
+
+
 # Activate a Scene with Automation
 As shown in the previous section, you may use the Home app to toggle scenes, however, you can also activate scenes in many other ways, including with Siri or with automation.
 
@@ -39,3 +41,6 @@ From the Home app, tap **Automation**, located in the bottom navigation.
 * Select the scene you wish to activate with this automation. You can also select individual accessories in addition to the ones configure in the chosen scene. Tap **Next**
 * Confirm the details of the automation and select **Done** in the top right corner. 
 Now your scene will activate automatically using the automation you have configured. 
+
+![Add Automation Video](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZxeWJreHQ4dDQ5MnA3aTByZ3pnaGN6bm54MHNqZTRwbmE2amNsdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/knbRML4kd2D1JPcP5I/giphy.gif)
+
