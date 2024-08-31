@@ -36,7 +36,7 @@ In order for other non-local players to connect to your Minecraft server, you wi
 
 ## Locate Your Local IP Address
 Your computer has multiple IP addresses, the two you will need for this step are your local/internal and router IP address. 
-* Navigate to the **System Settings** app on your Mac.
+* Navigate to the *System Settings* app on your Mac.
 * Select **Network** in the left rail.
 * On the network you are connected to you, select **Details** to the right of the network name.
 * In the left rail, select TCP/IP.
@@ -46,7 +46,7 @@ Your computer has multiple IP addresses, the two you will need for this step are
 * Open your web browser and type the router IP address you found in the previous steps into the URL bar.
 * use the prompt to Login to your router using your router credentials (This is different than your Network name and password). If this is your first time logging in to your router, the username by default is usually `admin` and the password is either `password` or `admin`.
 
-Each router interface is different and I recommend searching for instructions for your specific model/brand of router, but in general you will be searching for advanced settings, and a section labeled port forwarding.
+Each router interface is different and I recommend searching for instructions for your specific model/brand of router, but in general you will be searching for advanced settings, and a section labeled, *Port Forwarding*.
 
 Once you have found the settings for port forwarding, set the external and internal ports to `TCP/UDP: 25565` (The port used for Minecraft: Java Edition), and set the Internal IP address to the local/internal IP you found in your MacOS System Settings. 
 
@@ -64,7 +64,7 @@ You will first need to find your external IP address, this is different than the
 * Locate `server-ip=` and enter in your IP address, e.g. `server-ip=[your IP address]`
 * Save and close the file.
 
-The server is now ready to run, using the **start.bat** file in the "Minecraft Server" folder, and players can start connecting to play online.
+The server is now ready to run using the **start.bat** file in the "Minecraft Server" folder, and players can start connecting to play online.
 
 # Helpful Server Commands
 Below is a list of helpful commands to know as the server admin:
