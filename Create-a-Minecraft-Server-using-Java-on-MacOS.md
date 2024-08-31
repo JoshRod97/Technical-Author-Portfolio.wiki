@@ -68,7 +68,16 @@ The server is now ready to run, using the **start.bat** file in the "Minecraft S
 # Helpful Server Commands
 Below is a list of helpful commands to know as the server admin:
 
-
+|Command|Description|
+---|---
+|`/op [player name]`|Gives user Admin privileges|
+|/list|List all active players on the server|
+|/ban [player name]|Ban player from your sever|
+|/ban-ip [Player IP address]|Bans player based on their IP address from your server]
+|/kick [player name]|Kick player from your server|
+|/difficulty [Peaceful/Easy/Normal/Hard]|Change world difficulty|
+|/defaultgamemode [Creative/Survival/Adventure]|Changes the default gamemode for your server world.
+|/help|list of server commands|
 
 
 
