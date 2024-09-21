@@ -10,7 +10,7 @@ To get started you will need:
 
 # Download the Minecraft Server Files.
 
-Download the latest version Minecraft server located [here](https://www.minecraft.net/en-us/download/server). Once the download is complete, locate the **server.jar** file in your **Downloads** folder and drag and drop it to your **Desktop**.
+Download the latest version of Minecraft Server located [here](https://www.minecraft.net/en-us/download/server). Once the download is complete, locate the **server.jar** file in your **Downloads** folder and drag and drop it to your **Desktop**.
 * Create a new Folder on your Desktop and name it "Minecraft Server." Then, drag and drop the server.jar into the new "Minecraft Server" folder.
 
 You will now need to open the *Terminal* app on your mac to finish the Minecraft server download process. 
